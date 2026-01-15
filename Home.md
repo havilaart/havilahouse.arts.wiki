@@ -1,10 +1,10 @@
-Welcome to the havilahouse.arts wiki!
+Welcome to **HAVILA HOUSE.ARTS NEGRO AFRICAN**!
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Havilahaouse Arts</title>
+  <title>Havila house. Arts Negro African</title>
   <style>
     body { font-family: 'Open Sans', sans-serif; margin:0; background:#fdf6e3; color:#333; }
     header { background:#8b0000; color:#fff; padding:30px; text-align:center; }
@@ -20,7 +20,7 @@ Welcome to the havilahouse.arts wiki!
 </head>
 <body>
   <header>
-    <h1>Havilahaouse Arts</h1>
+    <h1>Havila house. Arts Negro African</h1>
     <p>Un espace artistique et culturel</p>
   </header>
   <nav>
@@ -32,7 +32,7 @@ Welcome to the havilahouse.arts wiki!
   </nav>
   <section id="about">
     <h2>À propos</h2>
-    <p>Havilahaouse Arts est une plateforme dédiée à la créativité, la culture et l’expression artistique.</p>
+    <p>Havila house. Arts Negro African est une plateforme dédiée à la créativité, la culture et l’expression artistique.</p>
   </section>
   <section id="gallery">
     <h2>Galerie</h2>
@@ -52,11 +52,11 @@ Welcome to the havilahouse.arts wiki!
   </section>
   <section id="contact">
     <h2>Contact</h2>
-    <p>Email : contact@havilahaouse.arts.com</p>
+    <p>Email : contact@havilahouse.arts.com</p>
     <p>Suivez-nous sur les réseaux sociaux.</p>
   </section>
   <footer>
-    <p>&copy; 2026 Havilahaouse Arts - Tous droits réservés</p>
+    <p>&copy; 2026 Havila house.Arts Negro African - Tous droits réservés</p>
   </footer>
 </body>
 </html>
